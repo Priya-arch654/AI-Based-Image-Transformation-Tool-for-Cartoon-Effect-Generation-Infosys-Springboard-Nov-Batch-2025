@@ -6,12 +6,11 @@
 </head>
 <body>
     <div class="container">
-        <div style="text-align: right; margin-bottom: 20px;">
-            <a href="/logout" class="btn" style="background: linear-gradient(45deg, #dc3545, #c82333);">Logout</a>
+        <div style="text-align: right; margin-bottom: 20px">
+            <a href="/logout" class="btn" style="background: linear-gradient(45deg, #dc3545, #c82333)">Logout</a>
         </div>
         <h1>AI Image Filter Dashboard</h1>
         <p class="subtitle">Choose your filter and transform photos instantly!</p>
-        
         <form action="/convert" method="POST" enctype="multipart/form-data">
             <input type="file" name="file" accept="image/*" required>
             <select name="filter" required>
@@ -22,7 +21,9 @@
             </select>
             <button type="submit">Apply AI Filter</button>
         </form>
+        <div>
+            <script src="/script.js"></script>
+        </div>
     </div>
-    <script src="/script.js"></script>
 </body>
 </html>
